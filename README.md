@@ -1,6 +1,7 @@
 ## Hello, I'm Yudith ✨
 
 ⚪️ Marketing Strategy & Analytics<br/> 
+[🪉Marketing Highlights Portfolio](https://canva.link/jeuw9x81wt022fy)
 🌱 9+ years of Strategic Social Media, Event, Marketing and Print<br/>
 📊 Using data to position for the future, not the trend<br/>
 💬 Ask me about: my cat 🐈 <-- Atlas, commonplacing📝, or MTG🧚🏼‍♀️<br/>
