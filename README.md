@@ -10,7 +10,7 @@
 ✉️ yudith.idelis@outlook.com<br/>
 ☎️ 352-573-3005<br/>
 🔵 [My Linkedin](https://www.linkedin.com/in/yudith-idelis-fernandez/)<br/>
-📃 [Resume](https://docs.google.com/document/d/1SVWg6DQoyCL_flhTVvIbQK7ojVNEZjyp/edit?usp=sharing&ouid=102340074459294308601&rtpof=true&sd=true)
+📃 [Resume](https://drive.google.com/file/d/1C4xxsKuA2oUGAdvHsPivFF__ahYXTxV2/view?usp=sharing)<br/>
 🪽 [Copy Examples](https://docs.google.com/document/d/1kn4bx8S4-OERoeh05XzVf9EioZakQn4eKeoqoyfkOgY/edit?usp=drive_link)
 
 # 💻 Tech Stack:
